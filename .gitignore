@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+**/.idea/
+.lock-waf_*
+build/
+node_modules/
+example_pebble_app Kopie/
+
+android/.gradle/
+android/.gradle-user-home/
+android/.kotlin/
+android/app/build/
+android/local.properties
+android/app/local.properties
+android/keystore.properties
+android/*.jks
+android/*.keystore

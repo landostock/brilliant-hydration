@@ -1,0 +1,144 @@
+{
+  "name": "brilliant-hydration",
+  "author": "Lando",
+  "version": "0.7.2",
+  "private": true,
+  "keywords": [
+    "pebble-app",
+    "watchapp",
+    "hydration",
+    "water"
+  ],
+  "dependencies": {
+    "@rebble/clay": "^1.0.10"
+  },
+  "pebble": {
+    "displayName": "Brilliant Hydration",
+    "enableMultiJS": true,
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": {
+      "TARGET_ML": 1,
+      "GLASS_ML": 2,
+      "SMALL_ML": 3,
+      "MEDIUM_ML": 4,
+      "LARGE_ML": 5,
+      "VIBRATION": 6,
+      "DISPLAY_UNIT": 7,
+      "REMINDERS_ENABLED": 8,
+      "REMINDER_START_MINUTES": 9,
+      "REMINDER_END_MINUTES": 10,
+      "REMINDER_MODE": 11,
+      "GOAL_GLASSES": 12,
+      "GOAL_MODE": 13,
+      "LANGUAGE": 14,
+      "ADD_ML": 15,
+      "CORRECTION_ML": 16,
+      "BUTTON_MODE": 17,
+      "OVER_GOAL_LAYER": 18,
+      "SYNC_COMMAND": 19,
+      "SYNC_PROTOCOL": 20,
+      "SYNC_DATE_KEY": 21,
+      "SYNC_TOTAL_ML": 22,
+      "SYNC_TARGET_ML": 23,
+      "SYNC_REVISION": 24,
+      "SYNC_UPDATED_AT": 25,
+      "SYNC_RESTORE_NEEDED": 26,
+      "REMINDER_FOLLOW_UP_MODE": 27,
+      "REMINDER_FOLLOW_UP_MINUTES": 28,
+      "REMINDER_MAX_FOLLOW_UPS": 29,
+      "REMINDER_KEEP_OPEN": 30,
+      "REMINDER_ESCALATE_HAPTIC": 31
+    },
+    "companionApp": {
+      "android": {
+        "url": "https://landostock.github.io/brilliant-hydration/install-android.html",
+        "apps": [
+          {
+            "package": "com.brillianthydration.companion"
+          }
+        ]
+      }
+    },
+    "projectType": "native",
+    "resources": {
+      "media": [
+        {
+          "file": "images/menu_icon.png",
+          "menuIcon": true,
+          "name": "IMAGE_MENU_ICON",
+          "type": "bitmap"
+        },
+        {
+          "characterRegex": "[ -~ĈĉĜĝĤĥĴĵŜŝŬŭА-Яа-яЁёЄєІіЇїҐґ]",
+          "file": "fonts/Roboto-Regular.ttf",
+          "name": "FONT_ROBOTO_I18N_REGULAR_18",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~ĈĉĜĝĤĥĴĵŜŝŬŭА-Яа-яЁёЄєІіЇїҐґ]",
+          "file": "fonts/Roboto-Bold.ttf",
+          "name": "FONT_ROBOTO_I18N_BOLD_18",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~ĈĉĜĝĤĥĴĵŜŝŬŭА-Яа-яЁёЄєІіЇїҐґ]",
+          "file": "fonts/Roboto-Bold.ttf",
+          "name": "FONT_ROBOTO_I18N_BOLD_22",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~ĈĉĜĝĤĥĴĵŜŝŬŭА-Яа-яЁёЄєІіЇїҐґ]",
+          "file": "fonts/Roboto-Bold.ttf",
+          "name": "FONT_ROBOTO_I18N_BOLD_28",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上下版典保存撤销无可提醒分钟]",
+          "file": "fonts/CJK-Simplified-Medium.otf",
+          "name": "FONT_CJK_SIMPLIFIED_18",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上下版典保存撤销无可提醒分钟]",
+          "file": "fonts/CJK-Simplified-Medium.otf",
+          "name": "FONT_CJK_SIMPLIFIED_22",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上下版典保存撤销无可提醒分钟]",
+          "file": "fonts/CJK-Simplified-Medium.otf",
+          "name": "FONT_CJK_SIMPLIFIED_28",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上下版典儲存復原沒有可提醒分鐘]",
+          "file": "fonts/CJK-Traditional-Medium.otf",
+          "name": "FONT_CJK_TRADITIONAL_18",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上下版典儲存復原沒有可提醒分鐘]",
+          "file": "fonts/CJK-Traditional-Medium.otf",
+          "name": "FONT_CJK_TRADITIONAL_22",
+          "type": "font"
+        },
+        {
+          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上下版典儲存復原沒有可提醒分鐘]",
+          "file": "fonts/CJK-Traditional-Medium.otf",
+          "name": "FONT_CJK_TRADITIONAL_28",
+          "type": "font"
+        }
+      ]
+    },
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "emery"
+    ],
+    "uuid": "47672faa-3650-4aa4-b622-e1bdbd5d8ea7",
+    "watchapp": {
+      "watchface": false
+    }
+  }
+}

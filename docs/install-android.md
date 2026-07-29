@@ -1,0 +1,60 @@
+---
+layout: default
+title: Install Brilliant Hydration for Android
+---
+
+# Install the Android companion
+
+Brilliant Hydration for Android is optional and free. It adds a 31-day local Pebble backup,
+phone-based hydration history, CSV import, restore tools, and optional Health Connect
+synchronization.
+
+## Before installing
+
+The companion is distributed from the
+[official Brilliant Hydration GitHub repository](https://github.com/landostock/brilliant-hydration/releases)
+instead of Google Play. Android will therefore ask for permission to install an app from the browser
+or file manager you use. This permission applies only to that source and can be disabled again
+immediately after installation.
+
+## Installation
+
+1. Open the [latest Brilliant Hydration release](https://github.com/landostock/brilliant-hydration/releases/latest).
+2. Under **Assets**, download `brilliant-hydration-companion-0.7.2.apk`.
+3. Open the downloaded APK.
+4. If Android blocks it, choose **Settings** and temporarily enable **Allow from this source** for
+   your browser or file manager.
+5. Return to the installer and choose **Install**.
+6. Open Brilliant Hydration on both the phone and Pebble once to create the first backup.
+7. Health Connect remains off until you enable it and approve hydration access.
+
+The exact Android wording can vary by phone manufacturer. Brilliant Hydration never asks for the
+broad permission to install other apps itself.
+
+## Updating
+
+The companion checks the official GitHub releases at most once per day while it is in use. When a
+new version is available, open the release from inside Brilliant Hydration and install the new APK
+over the existing app.
+
+**Do not uninstall the existing companion before updating.** Installing over it preserves the local
+Pebble backup. Android accepts the update only when it carries the same permanent Brilliant
+Hydration signature.
+
+## Health Connect
+
+Health Connect is optional. Brilliant Hydration requests only hydration read and write permissions,
+writes daily water amounts, and reads only its own hydration records for recovery. Daily hydration
+targets remain local because Health Connect has no daily water-goal record.
+
+This build is distributed independently of Google Play and has not passed Google Play's health-app
+review. Permission availability can therefore vary with future Android and Health Connect policies.
+The Pebble backup, history, CSV import, and restore features do not require Health Connect.
+
+## Verify the download
+
+Download APKs only from the `landostock/brilliant-hydration` release page. Every public update is
+signed with the same Brilliant Hydration release key. Android rejects a modified update carrying a
+different signature.
+
+[Privacy policy](privacy-policy.html) · [Source code](https://github.com/landostock/brilliant-hydration)

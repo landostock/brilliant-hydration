@@ -1,0 +1,2 @@
+-keep class io.rebble.pebblekit2.** { *; }
+-keep class androidx.health.connect.client.** { *; }
