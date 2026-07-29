@@ -7,9 +7,11 @@ This project uses two independent release channels:
 
 ## One-time setup
 
-1. Keep the permanent Android release keystore outside version control and back it up securely.
-2. Copy `android/keystore.properties.example` to `android/keystore.properties`.
-3. Enter the local keystore path, alias, and passwords. Never commit this file.
+1. Run `./android/create-release-key.sh` once and choose a permanent password of at least 12
+   characters.
+2. Back up `android/brilliant-hydration-release.jks` and its password in two secure locations.
+   Losing either one makes compatible companion updates impossible.
+3. Never commit the keystore or `android/keystore.properties`; both are ignored by Git.
 4. In the GitHub repository, enable Pages from the `main` branch and `/docs` folder.
 5. Confirm that `https://landostock.github.io/brilliant-hydration/privacy-policy.html` and
    `https://landostock.github.io/brilliant-hydration/install-android.html` are public.
@@ -18,9 +20,9 @@ This project uses two independent release channels:
 
 1. Set `versionName` and increment `versionCode` in `android/app/build.gradle.kts`.
 2. Run the complete test and lint suite.
-3. Build `assembleRelease`.
+3. Run `./android/build-signed-release.sh`.
 4. Verify the APK signature and test an update over the previous public companion.
-5. Rename the APK to `brilliant-hydration-companion-VERSION.apk`.
+5. Use the generated `dist/brilliant-hydration-companion-VERSION.apk`.
 6. Create GitHub release tag `vVERSION`, paste the English release notes, and attach the APK.
 7. Verify that the app's update check discovers the release and opens the correct page.
 
