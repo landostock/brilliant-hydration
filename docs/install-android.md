@@ -20,7 +20,7 @@ immediately after installation.
 ## Installation
 
 1. Open the [latest Brilliant Hydration release](https://github.com/landostock/brilliant-hydration/releases/latest).
-2. Under **Assets**, download `brilliant-hydration-companion-0.7.2.apk`.
+2. Under **Assets**, download the file named `brilliant-hydration-companion-VERSION.apk`.
 3. Open the downloaded APK.
 4. If Android blocks it, choose **Settings** and temporarily enable **Allow from this source** for
    your browser or file manager.
