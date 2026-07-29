@@ -49,11 +49,9 @@ internal class GitHubUpdateChecker(private val context: Context) {
             }
             .getOrElse { UpdateCheckResult.Failed }
 
-        if (result != UpdateCheckResult.Failed) {
-            preferences.edit()
-                .putLong(LAST_CHECKED_AT, Instant.now().epochSecond)
-                .apply()
-        }
+        preferences.edit()
+            .putLong(LAST_CHECKED_AT, Instant.now().epochSecond)
+            .apply()
         return result
     }
 
