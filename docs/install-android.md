@@ -57,4 +57,8 @@ Download APKs only from the `landostock/brilliant-hydration` release page. Every
 signed with the same Brilliant Hydration release key. Android rejects a modified update carrying a
 different signature.
 
+Official signing certificate SHA-256:
+
+`6D:5F:46:1A:6F:C6:60:C5:B4:E6:03:9A:8E:82:8D:42:A0:58:08:22:B2:DF:D4:9F:B9:FF:0F:12:4D:50:AA:1C`
+
 [Privacy policy](privacy-policy.html) · [Source code](https://github.com/landostock/brilliant-hydration)

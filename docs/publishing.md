@@ -26,6 +26,10 @@ This project uses two independent release channels:
 6. Create GitHub release tag `vVERSION`, paste the English release notes, and attach the APK.
 7. Verify that the app's update check discovers the release and opens the correct page.
 
+The permanent signing certificate SHA-256 is:
+
+`6D:5F:46:1A:6F:C6:60:C5:B4:E6:03:9A:8E:82:8D:42:A0:58:08:22:B2:DF:D4:9F:B9:FF:0F:12:4D:50:AA:1C`
+
 Never publish a debug APK. Debug and release builds use different signatures, forcing users to
 remove the app before switching and thereby losing its private local backup.
 
