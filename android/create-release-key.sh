@@ -6,6 +6,8 @@ KEYSTORE_FILE="$SCRIPT_DIR/brilliant-hydration-release.jks"
 PROPERTIES_FILE="$SCRIPT_DIR/keystore.properties"
 KEY_ALIAS="brilliant-hydration-release"
 
+umask 077
+
 if [[ -e "$KEYSTORE_FILE" || -e "$PROPERTIES_FILE" ]]; then
   echo "A Brilliant Hydration release key already exists. Nothing was changed."
   exit 1
@@ -47,7 +49,6 @@ fi
   -validity 10000 \
   -dname "CN=Lando Stock, O=Brilliant Hydration"
 
-umask 077
 {
   echo "storeFile=brilliant-hydration-release.jks"
   echo "storePassword=$STORE_PASSWORD"
