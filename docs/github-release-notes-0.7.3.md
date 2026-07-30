@@ -8,7 +8,8 @@ The optional Android companion adds:
 - optional Health Connect synchronization
 
 This update also strengthens import validation, encrypted backup, update checks, and dependency
-security.
+security. The companion now includes Brilliant Hydration's MPL 2.0 software license and keeps
+third-party licenses clearly separated.
 
 Download `brilliant-hydration-companion-0.7.3.apk` from **Assets** and install it over the existing
 companion to keep your local backup. Do not uninstall first.
