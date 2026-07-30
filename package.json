@@ -1,7 +1,7 @@
 {
   "name": "brilliant-hydration",
   "author": "Lando",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "private": true,
   "keywords": [
     "pebble-app",
@@ -95,37 +95,37 @@
           "type": "font"
         },
         {
-          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上下版典保存撤销无可提醒分钟]",
+          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上中下版典保存撤销无可提醒分钟]",
           "file": "fonts/CJK-Simplified-Medium.otf",
           "name": "FONT_CJK_SIMPLIFIED_18",
           "type": "font"
         },
         {
-          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上下版典保存撤销无可提醒分钟]",
+          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上中下版典保存撤销无可提醒分钟]",
           "file": "fonts/CJK-Simplified-Medium.otf",
           "name": "FONT_CJK_SIMPLIFIED_22",
           "type": "font"
         },
         {
-          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上下版典保存撤销无可提醒分钟]",
+          "characterRegex": "[ -~？喝水时间今日目标达成已完成超出还差吗经是天重新开始杯近平均饮统计新按键上中下版典保存撤销无可提醒分钟]",
           "file": "fonts/CJK-Simplified-Medium.otf",
           "name": "FONT_CJK_SIMPLIFIED_28",
           "type": "font"
         },
         {
-          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上下版典儲存復原沒有可提醒分鐘]",
+          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上中下版典儲存復原沒有可提醒分鐘]",
           "file": "fonts/CJK-Traditional-Medium.otf",
           "name": "FONT_CJK_TRADITIONAL_18",
           "type": "font"
         },
         {
-          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上下版典儲存復原沒有可提醒分鐘]",
+          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上中下版典儲存復原沒有可提醒分鐘]",
           "file": "fonts/CJK-Traditional-Medium.otf",
           "name": "FONT_CJK_TRADITIONAL_22",
           "type": "font"
         },
         {
-          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上下版典儲存復原沒有可提醒分鐘]",
+          "characterRegex": "[ -~？喝水時間今日目標達成已完成超出還差嗎經是天重新開始杯近平均飲統計新按鍵上中下版典儲存復原沒有可提醒分鐘]",
           "file": "fonts/CJK-Traditional-Medium.otf",
           "name": "FONT_CJK_TRADITIONAL_28",
           "type": "font"

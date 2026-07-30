@@ -17,7 +17,7 @@
     <string name="history_chart_description">飲水紀錄。每日平均 %1$s，達標天數：%2$d。</string>
     <string name="daily_goals">每日目標</string>
     <string name="data_import">匯入資料</string>
-    <string name="csv_format_help">三欄：日期 | 飲水量 | 每日目標。日期使用 YYYY-MM-DD，兩個數值皆使用整數毫升；標題列可省略。可匯入今天及之前 30 天的資料。</string>
+    <string name="csv_format_help">三欄：日期 | 飲水量 | 每日目標。日期使用 YYYY-MM-DD，數值使用整數毫升。飲水量：1–99,999 mL；目標：250–10,000 mL。標題列可省略，可匯入今天及之前 30 天的資料。</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">填補空缺</string>
     <string name="csv_fill_empty_description">只為缺少或目前為 0 mL 的日期匯入飲水量和目標。</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">填補空缺</string>
     <string name="csv_import_complete">已匯入：%1$d · 未變更：%2$d</string>
     <string name="csv_read_failed">無法將此檔案作為三欄 CSV 讀取。</string>
-    <string name="csv_row_invalid">第 %1$d 行無效。請使用 YYYY-MM-DD，並為飲水量和目標填寫整數毫升數。</string>
+    <string name="csv_row_invalid">第 %1$d 行無效。請使用 YYYY-MM-DD，飲水量須為 1–99,999 mL，目標須為 250–10,000 mL。</string>
     <string name="csv_duplicate_date">CSV 第 %1$d 行包含重複日期。</string>
     <string name="csv_date_out_of_range">第 %1$d 行不在最近 31 天內或屬於未來日期。</string>
     <string name="connections">連線</string>
@@ -92,4 +92,6 @@
     <string name="update_dialog_body">版本 %1$s 已發布。請開啟官方 GitHub 版本頁面查看並安裝。</string>
     <string name="later">稍後</string>
     <string name="update_install_note">Android 可能會要求你允許瀏覽器安裝 App，此操作只需一次。請直接覆蓋安裝更新，以保留本機備份。</string>
+    <string name="full_privacy_policy">完整隱私權政策</string>
+    <string name="third_party_licenses">第三方授權</string>
 </resources>

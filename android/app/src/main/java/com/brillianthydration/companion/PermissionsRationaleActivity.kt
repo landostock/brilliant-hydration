@@ -1,5 +1,6 @@
 package com.brillianthydration.companion
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -20,6 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.core.net.toUri
 
 class PermissionsRationaleActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -27,14 +29,38 @@ class PermissionsRationaleActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             BrilliantTheme {
-                PrivacyScreen(onClose = ::finish)
+                PrivacyScreen(
+                    onClose = ::finish,
+                    onOpenFullPolicy = {
+                        startActivity(
+                            Intent(
+                                Intent.ACTION_VIEW,
+                                PRIVACY_POLICY_URL.toUri(),
+                            ),
+                        )
+                    },
+                    onOpenThirdPartyLicenses = {
+                        startActivity(
+                            Intent(this, ThirdPartyNoticesActivity::class.java),
+                        )
+                    },
+                )
             }
         }
+    }
+
+    private companion object {
+        const val PRIVACY_POLICY_URL =
+            "https://landostock.github.io/brilliant-hydration/privacy-policy.html"
     }
 }
 
 @Composable
-private fun PrivacyScreen(onClose: () -> Unit) {
+private fun PrivacyScreen(
+    onClose: () -> Unit,
+    onOpenFullPolicy: () -> Unit,
+    onOpenThirdPartyLicenses: () -> Unit,
+) {
     Scaffold(containerColor = MaterialTheme.colorScheme.background) { padding ->
         Column(
             modifier = Modifier
@@ -69,6 +95,12 @@ private fun PrivacyScreen(onClose: () -> Unit) {
                 stringResource(R.string.privacy_control_title),
                 stringResource(R.string.privacy_control_body),
             )
+            TextButton(onClick = onOpenFullPolicy) {
+                Text(stringResource(R.string.full_privacy_policy))
+            }
+            TextButton(onClick = onOpenThirdPartyLicenses) {
+                Text(stringResource(R.string.third_party_licenses))
+            }
         }
     }
 }

@@ -1,0 +1,23 @@
+BRILLIANT HYDRATION THIRD-PARTY NOTICES
+
+The Android companion includes software from the Android Open Source Project,
+AndroidX, Jetpack Compose, Health Connect, Kotlin, Kotlin Coroutines,
+PebbleKitAndroid2, Apache Commons CSV, and Kermit. These components are
+licensed under the Apache License 2.0. Their source repositories and current
+copyright notices are available from:
+
+https://source.android.com/
+https://github.com/androidx/androidx
+https://github.com/JetBrains/kotlin
+https://github.com/Kotlin/kotlinx.coroutines
+https://github.com/pebble-dev/PebbleKitAndroid2
+https://github.com/apache/commons-csv
+https://github.com/touchlab/Kermit
+
+The Pebble watch app uses Clay, Copyright (c) 2016 Pebble Technology, under
+the MIT License.
+
+The watch app embeds Roboto font subsets under the Apache License 2.0 and
+Noto CJK font subsets under the SIL Open Font License 1.1.
+
+The complete license texts follow.

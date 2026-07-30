@@ -17,7 +17,7 @@
     <string name="history_chart_description">Hydration history. Daily average: %1$s. Days on goal: %2$d.</string>
     <string name="daily_goals">Daily goals</string>
     <string name="data_import">Data import</string>
-    <string name="csv_format_help">Three columns: date | amount | daily goal. Use YYYY-MM-DD and whole milliliters for both values; a header is optional. Dates can cover today and the previous 30 days.</string>
+    <string name="csv_format_help">Three columns: date | amount | daily goal. Use YYYY-MM-DD and whole milliliters. Amount: 1–99,999 mL. Goal: 250–10,000 mL. A header is optional; dates can cover today and the previous 30 days.</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">Fill gaps</string>
     <string name="csv_fill_empty_description">Imports amount and goal only for dates that are missing or currently contain 0 mL.</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">Fill gaps</string>
     <string name="csv_import_complete">Imported: %1$d · Unchanged: %2$d</string>
     <string name="csv_read_failed">The file could not be read as a three-column CSV.</string>
-    <string name="csv_row_invalid">Line %1$d is invalid. Use YYYY-MM-DD and whole milliliters for amount and goal.</string>
+    <string name="csv_row_invalid">Line %1$d is invalid. Use YYYY-MM-DD, an amount from 1–99,999 mL, and a goal from 250–10,000 mL.</string>
     <string name="csv_duplicate_date">Duplicate date in CSV row: %1$d.</string>
     <string name="csv_date_out_of_range">Line %1$d is outside the last 31 days or lies in the future.</string>
     <string name="connections">Connections</string>
@@ -79,6 +79,8 @@
     <string name="privacy_backup_body">Android may include the private hydration database in your encrypted device backup, depending on your system backup settings.</string>
     <string name="privacy_control_title">Your control</string>
     <string name="privacy_control_body">There is no Brilliant Hydration account, advertising SDK, analytics service, or developer-operated server. You can pause Health Connect sync or revoke access at any time.</string>
+    <string name="full_privacy_policy">Full privacy policy</string>
+    <string name="third_party_licenses">Third-party licenses</string>
     <string name="app_updates">App updates</string>
     <string name="companion_version">Companion %1$s</string>
     <string name="update_github_description">Updates are published through the official Brilliant Hydration page on GitHub.</string>

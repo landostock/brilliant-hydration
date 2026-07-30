@@ -45,6 +45,10 @@ class HydrationCsvException(
 
 object HydrationCsvImporter {
     const val MAX_FILE_CHARS = 512 * 1024
+    const val MIN_TARGET_ML = 250
+    const val MAX_TARGET_ML = 10_000
+    const val MIN_AMOUNT_ML = 1
+    const val MAX_AMOUNT_ML = 99_999
 
     fun readAndParse(
         reader: Reader,
@@ -80,8 +84,16 @@ object HydrationCsvImporter {
                         cause = it,
                     )
                 }
-            val amountMl = parseMilliliters(record[1], lineNumber)
-            val targetMl = parseMilliliters(record[2], lineNumber)
+            val amountMl = parseMilliliters(
+                value = record[1],
+                lineNumber = lineNumber,
+                validRange = MIN_AMOUNT_ML..MAX_AMOUNT_ML,
+            )
+            val targetMl = parseMilliliters(
+                value = record[2],
+                lineNumber = lineNumber,
+                validRange = MIN_TARGET_ML..MAX_TARGET_ML,
+            )
 
             if (date < earliestDate || date > today) {
                 throw HydrationCsvException(
@@ -151,11 +163,15 @@ object HydrationCsvImporter {
             record[2].trim().lowercase(Locale.ROOT) in TARGET_HEADERS
     }
 
-    private fun parseMilliliters(value: String, lineNumber: Long): Int =
+    private fun parseMilliliters(
+        value: String,
+        lineNumber: Long,
+        validRange: IntRange,
+    ): Int =
         value.trim()
             .takeIf { it.matches(WHOLE_MILLILITERS) }
             ?.toIntOrNull()
-            ?.takeIf { it in 1..99999 }
+            ?.takeIf { it in validRange }
             ?: throw HydrationCsvException(
                 reason = HydrationCsvError.INVALID_ROW,
                 lineNumber = lineNumber,

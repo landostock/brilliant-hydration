@@ -39,6 +39,9 @@ typedef struct {
   const char *stats_intake;
   const char *stats_goal;
   const char *stats_button;
+  const char *button_up;
+  const char *button_select;
+  const char *button_down;
   const char *new_controls;
   const char *use_new_controls;
   const char *keep_classic_controls;

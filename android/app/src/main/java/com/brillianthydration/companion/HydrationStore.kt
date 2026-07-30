@@ -18,6 +18,11 @@ class HydrationStore private constructor(context: Context) {
     private val appContext = context.applicationContext
     private val database = HydrationDatabase(appContext)
     private val preferences = appContext.getSharedPreferences(PREFERENCES_NAME, Context.MODE_PRIVATE)
+
+    init {
+        sanitizeStoredDays(database.writableDatabase)
+    }
+
     private val mutableSnapshot = MutableStateFlow(loadSnapshot())
 
     val snapshot: StateFlow<HydrationSnapshot> = mutableSnapshot
@@ -52,6 +57,7 @@ class HydrationStore private constructor(context: Context) {
                 healthSyncedVersion = existing?.healthSyncedVersion ?: 0,
             ),
         )
+        sanitizeStoredDays(writable)
         setLastWatchSync(Instant.now().epochSecond)
         refresh()
         return result
@@ -74,6 +80,7 @@ class HydrationStore private constructor(context: Context) {
                 healthSyncedVersion = maxOf(1, day.healthVersion),
             ),
         )
+        sanitizeStoredDays(writable)
         refresh()
     }
 
@@ -108,8 +115,18 @@ class HydrationStore private constructor(context: Context) {
     ): HydrationImportResult {
         require(rows.isNotEmpty() && rows.size <= 31)
         require(rows.map { it.dateKey }.distinct().size == rows.size)
-        require(rows.all { it.totalMl in 1..99999 })
-        require(rows.all { it.targetMl in 1..99999 })
+        require(
+            rows.all {
+                it.totalMl in
+                    HydrationCsvImporter.MIN_AMOUNT_ML..HydrationCsvImporter.MAX_AMOUNT_ML
+            },
+        )
+        require(
+            rows.all {
+                it.targetMl in
+                    HydrationCsvImporter.MIN_TARGET_ML..HydrationCsvImporter.MAX_TARGET_ML
+            },
+        )
         val today = LocalDate.now()
         val earliestDate = today.minusDays(30)
         require(
@@ -159,6 +176,7 @@ class HydrationStore private constructor(context: Context) {
                 )
                 imported++
             }
+            sanitizeStoredDays(this)
         }
         refresh()
         return HydrationImportResult(imported = imported, unchanged = unchanged)
@@ -281,11 +299,35 @@ class HydrationStore private constructor(context: Context) {
         )
 
     private fun valid(day: HydrationDay): Boolean =
-        day.dateKey in 20000101..29991231 &&
+        dateKeyInRecoveryWindow(day.dateKey) &&
             day.totalMl in 0..99999 &&
             day.targetMl in 250..10000 &&
             day.watchRevision > 0 &&
             day.updatedAt >= 0
+
+    private fun sanitizeStoredDays(db: SQLiteDatabase) {
+        val today = LocalDate.now()
+        val earliestDateKey = HydrationDay.dateKey(today.minusDays(30))
+        val todayDateKey = HydrationDay.dateKey(today)
+        db.delete(
+            TABLE_DAYS,
+            """
+            $COLUMN_DATE_KEY < ? OR $COLUMN_DATE_KEY > ? OR
+            $COLUMN_TOTAL_ML < 0 OR $COLUMN_TOTAL_ML > 99999 OR
+            $COLUMN_WATCH_REVISION <= 0 OR $COLUMN_UPDATED_AT < 0 OR
+            $COLUMN_HEALTH_VERSION < 0 OR $COLUMN_HEALTH_SYNCED_VERSION < 0
+            """.trimIndent().replace('\n', ' '),
+            arrayOf(earliestDateKey.toString(), todayDateKey.toString()),
+        )
+        db.execSQL(
+            """
+            UPDATE $TABLE_DAYS
+            SET $COLUMN_TARGET_ML =
+                MIN(10000, MAX(250, $COLUMN_TARGET_ML))
+            WHERE $COLUMN_TARGET_ML < 250 OR $COLUMN_TARGET_ML > 10000
+            """.trimIndent(),
+        )
+    }
 
     companion object {
         private const val PREFERENCES_NAME = "brilliant_hydration"
@@ -340,4 +382,17 @@ class HydrationStore private constructor(context: Context) {
 
         override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) = Unit
     }
+}
+
+internal fun dateKeyInRecoveryWindow(
+    dateKey: Int,
+    today: LocalDate = LocalDate.now(),
+): Boolean {
+    val date = runCatching {
+        LocalDate.parse(
+            dateKey.toString(),
+            DateTimeFormatter.BASIC_ISO_DATE,
+        )
+    }.getOrNull() ?: return false
+    return date >= today.minusDays(30) && date <= today
 }

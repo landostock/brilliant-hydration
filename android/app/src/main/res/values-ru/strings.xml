@@ -17,7 +17,7 @@
     <string name="history_chart_description">История гидратации. Среднее за день: %1$s. Дней с достигнутой целью: %2$d.</string>
     <string name="daily_goals">Ежедневные цели</string>
     <string name="data_import">Импорт данных</string>
-    <string name="csv_format_help">Три столбца: дата | количество | дневная цель. Используйте ГГГГ-ММ-ДД и целое число миллилитров для обоих значений; заголовок необязателен. Доступны сегодня и предыдущие 30 дней.</string>
+    <string name="csv_format_help">Три столбца: дата | количество | дневная цель. Используйте ГГГГ-ММ-ДД и целые миллилитры. Количество: 1–99 999 mL. Цель: 250–10 000 mL. Заголовок необязателен; доступны сегодня и предыдущие 30 дней.</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">Заполнить пропуски</string>
     <string name="csv_fill_empty_description">Импортирует количество и цель только для отсутствующих дат или дат, где сейчас указано 0 mL.</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">Заполнить пропуски</string>
     <string name="csv_import_complete">Импортировано: %1$d · Без изменений: %2$d</string>
     <string name="csv_read_failed">Не удалось прочитать файл как CSV с тремя столбцами.</string>
-    <string name="csv_row_invalid">Строка %1$d недействительна. Используйте ГГГГ-ММ-ДД и целое число миллилитров для количества и цели.</string>
+    <string name="csv_row_invalid">Строка %1$d недействительна. Используйте ГГГГ-ММ-ДД, количество 1–99 999 mL и цель 250–10 000 mL.</string>
     <string name="csv_duplicate_date">Повторяющаяся дата в строке CSV: %1$d.</string>
     <string name="csv_date_out_of_range">Строка %1$d находится за пределами последних 31 дня или содержит будущую дату.</string>
     <string name="connections">Подключения</string>
@@ -95,4 +95,6 @@
     <string name="update_dialog_body">Версия %1$s готова. Откройте официальный выпуск в GitHub, чтобы ознакомиться с ним и установить.</string>
     <string name="later">Позже</string>
     <string name="update_install_note">Android может один раз попросить разрешить установку приложений из браузера. Устанавливайте обновления поверх существующего приложения, чтобы сохранить локальную копию.</string>
+    <string name="full_privacy_policy">Полная политика конфиденциальности</string>
+    <string name="third_party_licenses">Лицензии сторонних компонентов</string>
 </resources>

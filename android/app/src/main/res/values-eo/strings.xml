@@ -17,7 +17,7 @@
     <string name="history_chart_description">Historio de hidratado. Taga mezumo: %1$s. Tagoj kun atingita celo: %2$d.</string>
     <string name="daily_goals">Tagaj celoj</string>
     <string name="data_import">Importi datumojn</string>
-    <string name="csv_format_help">Tri kolumnoj: dato | trinkita kvanto | taga celo. Uzu JJJJ-MM-TT kaj tutajn mililitrojn por ambaŭ valoroj; kaplinio estas nedeviga. Eblas hodiaŭ kaj la antaŭaj 30 tagoj.</string>
+    <string name="csv_format_help">Tri kolumnoj: dato | trinkita kvanto | taga celo. Uzu JJJJ-MM-TT kaj tutajn mililitrojn. Kvanto: 1–99 999 mL. Celo: 250–10 000 mL. Kaplinio estas nedeviga; eblas hodiaŭ kaj la antaŭaj 30 tagoj.</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">Plenigi mankojn</string>
     <string name="csv_fill_empty_description">Importas kvanton kaj celon nur por mankantaj datoj aŭ datoj kiuj nun enhavas 0 mL.</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">Plenigi mankojn</string>
     <string name="csv_import_complete">Importitaj: %1$d · Senŝanĝaj: %2$d</string>
     <string name="csv_read_failed">La dosiero ne povis esti legita kiel trikolumna CSV.</string>
-    <string name="csv_row_invalid">Linio %1$d estas nevalida. Uzu JJJJ-MM-TT kaj tutajn mililitrojn por kvanto kaj celo.</string>
+    <string name="csv_row_invalid">Linio %1$d estas nevalida. Uzu JJJJ-MM-TT, kvanton de 1–99 999 mL kaj celon de 250–10 000 mL.</string>
     <string name="csv_duplicate_date">Ripeta dato en CSV-linio: %1$d.</string>
     <string name="csv_date_out_of_range">Linio %1$d estas ekster la lastaj 31 tagoj aŭ en la estonteco.</string>
     <string name="connections">Konektoj</string>
@@ -93,4 +93,6 @@
     <string name="update_dialog_body">Versio %1$s estas preta. Malfermu la oficialan eldonon ĉe GitHub por kontroli kaj instali ĝin.</string>
     <string name="later">Poste</string>
     <string name="update_install_note">Android eble unufoje petos permesi instaladon el via retumilo. Instalu ĝisdatigojn super la ekzistanta programo por konservi la lokan sekurkopion.</string>
+    <string name="full_privacy_policy">Plena privateca politiko</string>
+    <string name="third_party_licenses">Licencoj de triaj partioj</string>
 </resources>

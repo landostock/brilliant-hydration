@@ -17,7 +17,7 @@
     <string name="history_chart_description">Historique d’hydratation. Moyenne quotidienne : %1$s. Jours avec l’objectif atteint : %2$d.</string>
     <string name="daily_goals">Objectifs quotidiens</string>
     <string name="data_import">Importer des données</string>
-    <string name="csv_format_help">Trois colonnes : date | quantité | objectif quotidien. Utilisez AAAA-MM-JJ et des millilitres entiers pour les deux valeurs ; l’en-tête est facultatif. Aujourd’hui et les 30 jours précédents sont acceptés.</string>
+    <string name="csv_format_help">Trois colonnes : date | quantité | objectif quotidien. Utilisez AAAA-MM-JJ et des millilitres entiers. Quantité : 1–99 999 mL. Objectif : 250–10 000 mL. L’en-tête est facultatif ; aujourd’hui et les 30 jours précédents sont acceptés.</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">Compléter les jours vides</string>
     <string name="csv_fill_empty_description">Importe quantité et objectif uniquement pour les dates absentes ou contenant actuellement 0 mL.</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">Compléter les jours vides</string>
     <string name="csv_import_complete">Importés : %1$d · Inchangés : %2$d</string>
     <string name="csv_read_failed">Le fichier n’a pas pu être lu comme un CSV à trois colonnes.</string>
-    <string name="csv_row_invalid">La ligne %1$d est invalide. Utilisez AAAA-MM-JJ et des millilitres entiers pour la quantité et l’objectif.</string>
+    <string name="csv_row_invalid">La ligne %1$d est invalide. Utilisez AAAA-MM-JJ, une quantité de 1–99 999 mL et un objectif de 250–10 000 mL.</string>
     <string name="csv_duplicate_date">Date en double à la ligne CSV : %1$d.</string>
     <string name="csv_date_out_of_range">La ligne %1$d est antérieure aux 31 derniers jours ou située dans le futur.</string>
     <string name="connections">Connexions</string>
@@ -94,4 +94,6 @@
     <string name="update_dialog_body">La version %1$s est prête. Ouvrez la version officielle sur GitHub pour la consulter et l’installer.</string>
     <string name="later">Plus tard</string>
     <string name="update_install_note">Android peut vous demander une fois d’autoriser les installations depuis votre navigateur. Installez les mises à jour par-dessus l’application existante afin de conserver la sauvegarde locale.</string>
+    <string name="full_privacy_policy">Politique de confidentialité complète</string>
+    <string name="third_party_licenses">Licences tierces</string>
 </resources>

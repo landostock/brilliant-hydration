@@ -58,3 +58,5 @@ A release is ready only after:
 - Health Connect denial, grant, sync, revocation, and unavailable states behave correctly
 - all Android resource locales contain the same strings
 - the public privacy and installation URLs work
+- Android cloud backup is limited to devices with encryption capability
+- GitHub dependency alerts and weekly Dependabot checks are enabled

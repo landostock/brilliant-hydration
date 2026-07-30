@@ -1604,27 +1604,28 @@ static void draw_update_intro(GContext *ctx, GRect bounds, const Theme *colors) 
             GRect(8, 16, bounds.size.w - 16, 26),
             colors->highlight, GTextAlignmentCenter);
 
-  const int row_x = 36;
-  const int value_x = 92;
+  const int row_x = 8;
+  const int row_label_width = 72;
+  const int value_x = 88;
   const int first_y = 58;
   const int row_height = 28;
-  draw_text(ctx, "UP", ui_font_regular_18(),
-            GRect(row_x, first_y, 48, row_height),
-            colors->muted, GTextAlignmentLeft);
+  draw_text(ctx, strings->button_up, ui_font_regular_18(),
+            GRect(row_x, first_y, row_label_width, row_height),
+            colors->muted, GTextAlignmentRight);
   draw_text(ctx, add_text, ui_font_bold_18(),
             GRect(value_x, first_y, bounds.size.w - value_x - 12, row_height),
             colors->text, GTextAlignmentLeft);
 
-  draw_text(ctx, "SELECT", ui_font_regular_18(),
-            GRect(row_x, first_y + 36, 58, row_height),
-            colors->muted, GTextAlignmentLeft);
+  draw_text(ctx, strings->button_select, ui_font_regular_18(),
+            GRect(row_x, first_y + 36, row_label_width, row_height),
+            colors->muted, GTextAlignmentRight);
   draw_text(ctx, strings->stats_button, ui_font_bold_18(),
             GRect(value_x, first_y + 36, bounds.size.w - value_x - 12, row_height),
             colors->text, GTextAlignmentLeft);
 
-  draw_text(ctx, "DOWN", ui_font_regular_18(),
-            GRect(row_x, first_y + 72, 58, row_height),
-            colors->muted, GTextAlignmentLeft);
+  draw_text(ctx, strings->button_down, ui_font_regular_18(),
+            GRect(row_x, first_y + 72, row_label_width, row_height),
+            colors->muted, GTextAlignmentRight);
   draw_text(ctx, subtract_text, ui_font_bold_18(),
             GRect(value_x, first_y + 72, bounds.size.w - value_x - 12, row_height),
             colors->text, GTextAlignmentLeft);
@@ -3452,10 +3453,74 @@ static int tuple_to_int(const Tuple *tuple, int fallback) {
   }
 
   if (tuple->type == TUPLE_CSTRING) {
-    return atoi(tuple->value->cstring);
+    const char *value = (const char *)tuple->value;
+    if (tuple->length < 2 || tuple->length > 12 ||
+        value[tuple->length - 1] != '\0') {
+      return fallback;
+    }
+
+    uint16_t index = 0;
+    bool negative = false;
+    if (value[index] == '-') {
+      negative = true;
+      index++;
+    } else if (value[index] == '+') {
+      index++;
+    }
+    if (index >= tuple->length - 1) {
+      return fallback;
+    }
+
+    const uint32_t limit = negative ? 2147483648u : 2147483647u;
+    uint32_t parsed = 0;
+    for (; index < tuple->length - 1; index++) {
+      const char character = value[index];
+      if (character < '0' || character > '9') {
+        return fallback;
+      }
+      const uint32_t digit = (uint32_t)(character - '0');
+      if (parsed > (limit - digit) / 10u) {
+        return fallback;
+      }
+      parsed = parsed * 10u + digit;
+    }
+    if (!negative) {
+      return (int32_t)parsed;
+    }
+    return parsed == 2147483648u
+      ? INT32_MIN
+      : -(int32_t)parsed;
   }
 
-  return tuple->value->int32;
+  if (tuple->type == TUPLE_INT) {
+    switch (tuple->length) {
+      case 1:
+        return tuple->value->int8;
+      case 2:
+        return tuple->value->int16;
+      case 4:
+        return tuple->value->int32;
+      default:
+        return fallback;
+    }
+  }
+
+  if (tuple->type == TUPLE_UINT) {
+    switch (tuple->length) {
+      case 1:
+        return tuple->value->uint8;
+      case 2:
+        return tuple->value->uint16;
+      case 4:
+        return tuple->value->uint32 <= INT32_MAX
+          ? (int32_t)tuple->value->uint32
+          : fallback;
+      default:
+        return fallback;
+    }
+  }
+
+  return fallback;
 }
 
 static void inbox_received_handler(DictionaryIterator *iter, void *context) {

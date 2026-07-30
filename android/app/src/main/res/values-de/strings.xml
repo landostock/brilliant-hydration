@@ -17,7 +17,7 @@
     <string name="history_chart_description">Trinkverlauf. Tagesschnitt: %1$s. Tage im Ziel: %2$d.</string>
     <string name="daily_goals">Tagesziele</string>
     <string name="data_import">Daten importieren</string>
-    <string name="csv_format_help">Drei Spalten: Datum | Trinkmenge | Tagesziel. Nutze JJJJ-MM-TT und für beide Werte ganze Milliliter; eine Kopfzeile ist optional. Möglich sind heute und die 30 Tage davor.</string>
+    <string name="csv_format_help">Drei Spalten: Datum | Trinkmenge | Tagesziel. Nutze JJJJ-MM-TT und ganze Milliliter. Menge: 1–99.999 mL. Ziel: 250–10.000 mL. Eine Kopfzeile ist optional; möglich sind heute und die 30 Tage davor.</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">Lücken füllen</string>
     <string name="csv_fill_empty_description">Importiert Trinkmenge und Ziel nur für Tage, die fehlen oder derzeit 0 mL enthalten.</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">Lücken füllen</string>
     <string name="csv_import_complete">Importiert: %1$d · Unverändert: %2$d</string>
     <string name="csv_read_failed">Die Datei konnte nicht als CSV mit drei Spalten gelesen werden.</string>
-    <string name="csv_row_invalid">Zeile %1$d ist ungültig. Nutze JJJJ-MM-TT und ganze Milliliter für Trinkmenge und Ziel.</string>
+    <string name="csv_row_invalid">Zeile %1$d ist ungültig. Nutze JJJJ-MM-TT, eine Menge von 1–99.999 mL und ein Ziel von 250–10.000 mL.</string>
     <string name="csv_duplicate_date">Doppeltes Datum in CSV-Zeile: %1$d.</string>
     <string name="csv_date_out_of_range">Zeile %1$d liegt außerhalb der letzten 31 Tage oder in der Zukunft.</string>
     <string name="connections">Verbindungen</string>
@@ -93,4 +93,6 @@
     <string name="update_dialog_body">Version %1$s ist verfügbar. Öffne das offizielle GitHub-Release, um es anzusehen und zu installieren.</string>
     <string name="later">Später</string>
     <string name="update_install_note">Android kann dich einmalig bitten, App-Installationen aus deinem Browser zu erlauben. Installiere Updates über die bestehende App, damit die lokale Sicherung erhalten bleibt.</string>
+    <string name="full_privacy_policy">Vollständige Datenschutzerklärung</string>
+    <string name="third_party_licenses">Drittanbieter-Lizenzen</string>
 </resources>

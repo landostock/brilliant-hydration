@@ -230,6 +230,8 @@ object HealthConnectSync {
         context: Context,
         client: HealthConnectClient,
     ): List<HydrationRecord> {
+        // This is only the active reconciliation window. Older Health Connect
+        // records remain untouched and available according to the user's settings.
         val end = Instant.now().plusSeconds(60)
         val start = LocalDate.now()
             .minusDays(31)

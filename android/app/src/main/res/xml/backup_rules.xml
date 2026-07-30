@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <full-backup-content>
-    <include domain="database" path="hydration.db" />
-    <include domain="sharedpref" path="brilliant_hydration.xml" />
+    <include
+        domain="database"
+        path="hydration.db"
+        requireFlags="clientSideEncryption" />
+    <include
+        domain="sharedpref"
+        path="brilliant_hydration.xml"
+        requireFlags="clientSideEncryption" />
 </full-backup-content>

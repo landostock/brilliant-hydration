@@ -1,6 +1,7 @@
 package com.brillianthydration.companion
 
 import android.content.Context
+import androidx.core.content.edit
 import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URI
@@ -49,9 +50,9 @@ internal class GitHubUpdateChecker(private val context: Context) {
             }
             .getOrElse { UpdateCheckResult.Failed }
 
-        preferences.edit()
-            .putLong(LAST_CHECKED_AT, Instant.now().epochSecond)
-            .apply()
+        preferences.edit {
+            putLong(LAST_CHECKED_AT, Instant.now().epochSecond)
+        }
         return result
     }
 
@@ -74,16 +75,37 @@ internal class GitHubUpdateChecker(private val context: Context) {
             }
 
             val payload = connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-            val json = JSONObject(payload)
-            val versionName = json.getString("tag_name").removePrefix("v")
-            val releaseUrl = json.getString("html_url")
-            require(URI(releaseUrl).run { scheme == "https" && host == GITHUB_HOST })
-            require(SemanticVersion.parse(versionName) != null)
-            AppRelease(versionName = versionName, releaseUrl = releaseUrl)
+            parseCompanionRelease(payload)
         } finally {
             connection.disconnect()
         }
     }
+}
+
+internal fun parseCompanionRelease(payload: String): AppRelease {
+    val json = JSONObject(payload)
+    val versionName = json.getString("tag_name").removePrefix("v")
+    val releaseUrl = json.getString("html_url")
+    require(URI(releaseUrl).run { scheme == "https" && host == "github.com" })
+    require(SemanticVersion.parse(versionName) != null)
+
+    val expectedApk = "brilliant-hydration-companion-$versionName.apk"
+    val assets = json.getJSONArray("assets")
+    require(
+        (0 until assets.length()).any { index ->
+            val asset = assets.getJSONObject(index)
+            asset.optString("name") == expectedApk &&
+                asset.optString("browser_download_url").let { downloadUrl ->
+                    runCatching {
+                        URI(downloadUrl).run {
+                            scheme == "https" &&
+                                (host == "github.com" || host == "objects.githubusercontent.com")
+                        }
+                    }.getOrDefault(false)
+                }
+        },
+    )
+    return AppRelease(versionName = versionName, releaseUrl = releaseUrl)
 }
 
 internal data class SemanticVersion(

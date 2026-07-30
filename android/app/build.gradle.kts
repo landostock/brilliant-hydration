@@ -14,14 +14,14 @@ val keystoreProperties = Properties().apply {
 
 android {
     namespace = "com.brillianthydration.companion"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.brillianthydration.companion"
         minSdk = 26
-        targetSdk = 36
-        versionCode = 1
-        versionName = "0.7.2"
+        targetSdk = 37
+        versionCode = 2
+        versionName = "0.7.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -78,11 +78,13 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-tooling-preview")
-    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.10.0")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
     implementation("androidx.health.connect:connect-client:1.1.0")
+    implementation("com.google.guava:guava:33.6.0-android")
     implementation("io.rebble.pebblekit2:client:1.2.0")
     implementation("org.apache.commons:commons-csv:1.14.1")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20260719")
 }

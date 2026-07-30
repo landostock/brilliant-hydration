@@ -17,7 +17,7 @@
     <string name="history_chart_description">Історія гідратації. У середньому за день: %1$s. Днів із виконаною ціллю: %2$d.</string>
     <string name="daily_goals">Денні цілі</string>
     <string name="data_import">Імпорт даних</string>
-    <string name="csv_format_help">Три стовпці: дата | кількість | денна ціль. Використовуйте РРРР-ММ-ДД і цілу кількість мілілітрів для обох значень; заголовок необов’язковий. Доступні сьогодні та попередні 30 днів.</string>
+    <string name="csv_format_help">Три стовпці: дата | кількість | денна ціль. Використовуйте РРРР-ММ-ДД і цілі мілілітри. Кількість: 1–99 999 mL. Ціль: 250–10 000 mL. Заголовок необов’язковий; доступні сьогодні та попередні 30 днів.</string>
     <string name="csv_example" tools:ignore="TypographyDashes">2026-07-25 | 1250 | 2000</string>
     <string name="csv_fill_empty">Заповнити пропуски</string>
     <string name="csv_fill_empty_description">Імпортує кількість і ціль лише для відсутніх дат або дат, що зараз містять 0 mL.</string>
@@ -33,7 +33,7 @@
     <string name="csv_import_fill">Заповнити пропуски</string>
     <string name="csv_import_complete">Імпортовано: %1$d · Без змін: %2$d</string>
     <string name="csv_read_failed">Не вдалося прочитати файл як CSV із трьома стовпцями.</string>
-    <string name="csv_row_invalid">Рядок %1$d недійсний. Використовуйте РРРР-ММ-ДД і цілу кількість мілілітрів для кількості та цілі.</string>
+    <string name="csv_row_invalid">Рядок %1$d недійсний. Використовуйте РРРР-ММ-ДД, кількість 1–99 999 mL і ціль 250–10 000 mL.</string>
     <string name="csv_duplicate_date">Повторна дата в рядку CSV: %1$d.</string>
     <string name="csv_date_out_of_range">Рядок %1$d виходить за межі останніх 31 дня або містить майбутню дату.</string>
     <string name="connections">Підключення</string>
@@ -95,4 +95,6 @@
     <string name="update_dialog_body">Версія %1$s готова. Відкрийте офіційний випуск у GitHub, щоб переглянути та встановити його.</string>
     <string name="later">Пізніше</string>
     <string name="update_install_note">Android може один раз попросити дозволити встановлення програм із браузера. Встановлюйте оновлення поверх наявної програми, щоб зберегти локальну копію.</string>
+    <string name="full_privacy_policy">Повна політика конфіденційності</string>
+    <string name="third_party_licenses">Ліцензії сторонніх компонентів</string>
 </resources>
