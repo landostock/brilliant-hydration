@@ -149,6 +149,13 @@ cd android
 
 The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
+## Contributing
+
+Please open an [issue](https://github.com/landostock/brilliant-hydration/issues/new/choose) before
+proposing code. Unsolicited external pull requests are closed automatically. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for the contribution process and [SECURITY.md](SECURITY.md) for
+private vulnerability reporting.
+
 ## License
 
 The original Brilliant Hydration source code is available under the

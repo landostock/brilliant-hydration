@@ -1,0 +1,55 @@
+name: Feature request
+description: Suggest an improvement or a new user experience.
+title: "[Idea] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the user problem before proposing implementation details. Features are
+        evaluated for the whole Brilliant Hydration experience, not only one device or workflow.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      options:
+        - Pebble watch app
+        - Android companion
+        - Watch and Android synchronization
+        - Installation or update
+        - Website or documentation
+        - Entire experience
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Explain the situation, who experiences it, and why the current behavior is insufficient.
+    validations:
+      required: true
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: Preferred experience
+      description: Describe how the feature should feel and behave from the user's perspective.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Mention any workarounds or other approaches you have considered.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues for a similar request.
+          required: true

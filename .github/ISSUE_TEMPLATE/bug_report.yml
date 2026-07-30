@@ -1,0 +1,84 @@
+name: Bug report
+description: Report something that is not working as expected.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Please do not include private health data, exported
+        hydration history, passwords, signing files, or other sensitive information.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      options:
+        - Pebble watch app
+        - Android companion
+        - Watch and Android synchronization
+        - Installation or update
+        - Website or documentation
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Brilliant Hydration version
+      description: Enter the version shown by the affected app, if available.
+      placeholder: "0.7.3"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and software
+      description: For example, Pebble Time 2 or Pixel 9 with Android 16.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the visible behavior and when it occurred.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add screenshots or non-sensitive logs if they help explain the problem.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues for the same problem.
+          required: true
+        - label: I removed private hydration data and other sensitive information.
+          required: true

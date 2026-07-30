@@ -1,0 +1,46 @@
+name: Question or support
+description: Ask for help with installation, configuration, backup, or synchronization.
+title: "[Support] "
+labels:
+  - question
+body:
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Watch installation or update
+        - Android companion installation or update
+        - Settings and controls
+        - Backup or restore
+        - Health Connect
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Brilliant Hydration version
+      placeholder: "0.7.3"
+
+  - type: textarea
+    id: question
+    attributes:
+      label: How can we help?
+      description: Do not include private hydration data, passwords, signing files, or other sensitive information.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempted
+    attributes:
+      label: What have you already tried?
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the installation guide and existing issues first.
+          required: true
