@@ -1,3 +1,7 @@
 title: Brilliant Hydration
 description: Hydration tracking for Pebble with an optional Android companion.
 theme: minima
+header_pages:
+  - install-android.md
+  - privacy-policy.md
+  - third-party-notices.md
