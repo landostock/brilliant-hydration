@@ -1,8 +1,18 @@
 # Brilliant Hydration
 
-Pebble Time 2 watchapp for very fast drink tracking.
+Fast hydration tracking for Pebble, with an optional Android companion for private backup, phone
+history, CSV import, and Health Connect.
 
-## Behavior
+## Repository structure
+
+- [`watch/`](watch/) contains the complete Pebble watch app: C code, PebbleKit JavaScript, settings,
+  translations, fonts, images, and build metadata.
+- [`android/`](android/) contains the optional Android companion.
+- [`docs/`](docs/) contains the public website, installation guide, privacy policy, architecture
+  notes, and release documentation.
+- The repository root contains shared licensing and project information.
+
+## Pebble watch behavior
 
 - New installs use Correction-first controls:
   - Up adds the configured drink amount, default `250 mL`.
@@ -48,7 +58,7 @@ Pebble Time 2 watchapp for very fast drink tracking.
 - The optional Android companion keeps the same 31-day recovery copy, can restore it to the Pebble,
   and can sync Brilliant Hydration's daily water totals to Health Connect.
 
-## Settings
+## Pebble watch settings
 
 Open the app settings in the Pebble companion app to configure:
 
@@ -108,6 +118,7 @@ control.
 ## Build the Pebble app
 
 ```bash
+cd watch
 pebble build
 ```
 
@@ -116,12 +127,14 @@ Target platform is `emery`.
 ## Install in emulator
 
 ```bash
+cd watch
 pebble install --emulator emery
 ```
 
 ## Install on Pebble
 
 ```bash
+cd watch
 pebble install --cloudpebble build/brilliant-hydration.pbw
 ```
 

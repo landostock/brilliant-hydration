@@ -5,6 +5,7 @@ import os.path
 
 top = '.'
 out = 'build'
+BUNDLE_NAME = 'brilliant-hydration.pbw'
 
 
 def options(ctx):
@@ -13,6 +14,7 @@ def options(ctx):
 
 def configure(ctx):
     ctx.load('pebble_sdk')
+    ctx.env.BUNDLE_NAME = BUNDLE_NAME
 
 
 def build(ctx):

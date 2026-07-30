@@ -4,17 +4,18 @@ Localization is split by runtime so language work does not touch hydration behav
 
 ## Watch
 
-`src/c/i18n.h` defines the stable language IDs and the semantic watch strings. `src/c/i18n.c`
-contains the compact translation table, automatic Pebble-locale resolution, decimal separators,
-and language-aware glass plural selection. `main.c` only asks for semantic strings. Embedded Roboto
-subsets provide Cyrillic and Esperanto glyphs; separate regional Noto Sans CJK subsets provide
-simplified and traditional Chinese glyphs. None of these languages depends on watch language packs.
+`watch/src/c/i18n.h` defines the stable language IDs and the semantic watch strings.
+`watch/src/c/i18n.c` contains the compact translation table, automatic Pebble-locale resolution,
+decimal separators, and language-aware glass plural selection. `watch/src/c/main.c` only asks for
+semantic strings. Embedded Roboto subsets provide Cyrillic and Esperanto glyphs; separate regional
+Noto Sans CJK subsets provide simplified and traditional Chinese glyphs. None of these languages
+depends on watch language packs.
 
 ## Companion settings
 
-Each language has one catalog in `src/pkjs/i18n/`. `src/pkjs/i18n/index.js` resolves explicit and
-automatic locales. `src/pkjs/config.js` owns only the Clay form structure and builds it from the
-selected catalog.
+Each language has one catalog in `watch/src/pkjs/i18n/`. `watch/src/pkjs/i18n/index.js` resolves
+explicit and automatic locales. `watch/src/pkjs/config.js` owns only the Clay form structure and
+builds it from the selected catalog.
 
 ## Android companion
 

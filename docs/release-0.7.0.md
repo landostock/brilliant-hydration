@@ -17,9 +17,9 @@
    Neither file nor password belongs in source control.
 5. Verify that `android/app/build/outputs/bundle/release/app-release.aab` is signed with the upload
    key, upload it using Play App Signing, and complete the store listing.
-6. Add the final Play URL to `pebble.companionApp.android.url` in `package.json`.
-7. Rebuild `build/brilliant-hydration.pbw` so the Pebble listing can lead Android users directly to
-   the companion.
+6. Add the final Play URL to `pebble.companionApp.android.url` in `watch/package.json`.
+7. Rebuild `watch/build/brilliant-hydration.pbw` so the Pebble listing can lead Android users
+   directly to the companion.
 8. Publish the Pebble update through the app store's normal update path. Do not tell existing users
    to remove the watch app.
 

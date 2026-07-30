@@ -20,7 +20,7 @@ assets are not licensed under the MPL 2.0. See [TRADEMARKS.md](TRADEMARKS.md).
 
 This exception includes the original artwork in these locations:
 
-- `resources/images/`
+- `watch/resources/images/`
 - `docs/assets/`
 - `android/app/src/main/res/drawable/ic_launcher_foreground.xml`
 - `android/app/src/main/res/drawable/ic_launcher_monochrome.xml`

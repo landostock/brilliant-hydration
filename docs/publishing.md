@@ -38,12 +38,12 @@ remove the app before switching and thereby losing its private local backup.
 ## Pebble release
 
 1. Keep the existing Brilliant Hydration UUID unchanged.
-2. Increment the Pebble version in `package.json`.
-3. Build and validate the final PBW.
+2. Increment the Pebble version in `watch/package.json`.
+3. Run `cd watch && pebble build` and validate the final PBW.
 4. Open the existing Brilliant Hydration entry at
    [developer.repebble.com](https://developer.repebble.com/dashboard).
 5. Add a release to the existing app; do not create a second app.
-6. Upload `build/brilliant-hydration.pbw` and paste the English release notes.
+6. Upload `watch/build/brilliant-hydration.pbw` and paste the English release notes.
 7. Confirm that the Android companion URL points to the public installation page.
 
 Tell existing users to install the update directly. Removing the watch app first clears its
