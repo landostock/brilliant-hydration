@@ -94,5 +94,6 @@
     <string name="later">Später</string>
     <string name="update_install_note">Android kann dich einmalig bitten, App-Installationen aus deinem Browser zu erlauben. Installiere Updates über die bestehende App, damit die lokale Sicherung erhalten bleibt.</string>
     <string name="full_privacy_policy">Vollständige Datenschutzerklärung</string>
+    <string name="software_license">Softwarelizenz</string>
     <string name="third_party_licenses">Drittanbieter-Lizenzen</string>
 </resources>

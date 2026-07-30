@@ -12,3 +12,6 @@ security.
 
 Download `brilliant-hydration-companion-0.7.3.apk` from **Assets** and install it over the existing
 companion to keep your local backup. Do not uninstall first.
+
+The source code is available under the Mozilla Public License 2.0:
+https://landostock.github.io/brilliant-hydration/software-license.html

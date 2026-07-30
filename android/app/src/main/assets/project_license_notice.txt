@@ -1,0 +1,14 @@
+BRILLIANT HYDRATION
+
+Copyright (c) 2026 Lando Stock.
+
+The original Brilliant Hydration source code is licensed under the Mozilla Public License 2.0.
+The corresponding source is available at:
+
+https://github.com/landostock/brilliant-hydration
+
+The Brilliant Hydration name, logo, app icons, screenshots, and official visual identity are not
+licensed under the MPL 2.0. The MPL does not grant trademark rights.
+
+Third-party components remain under their respective licenses and are listed separately under
+Third-party licenses.

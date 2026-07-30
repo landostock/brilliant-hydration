@@ -94,5 +94,6 @@
     <string name="later">Poste</string>
     <string name="update_install_note">Android eble unufoje petos permesi instaladon el via retumilo. Instalu ĝisdatigojn super la ekzistanta programo por konservi la lokan sekurkopion.</string>
     <string name="full_privacy_policy">Plena privateca politiko</string>
+    <string name="software_license">Programara licenco</string>
     <string name="third_party_licenses">Licencoj de triaj partioj</string>
 </resources>

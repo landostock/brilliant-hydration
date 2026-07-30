@@ -95,5 +95,6 @@
     <string name="later">Più tardi</string>
     <string name="update_install_note">Android potrebbe chiederti una sola volta di consentire le installazioni dal browser. Installa gli aggiornamenti sopra l’app esistente per conservare il backup locale.</string>
     <string name="full_privacy_policy">Informativa sulla privacy completa</string>
+    <string name="software_license">Licenza software</string>
     <string name="third_party_licenses">Licenze di terze parti</string>
 </resources>

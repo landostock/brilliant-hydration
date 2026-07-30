@@ -93,5 +93,6 @@
     <string name="later">稍後</string>
     <string name="update_install_note">Android 可能會要求你允許瀏覽器安裝 App，此操作只需一次。請直接覆蓋安裝更新，以保留本機備份。</string>
     <string name="full_privacy_policy">完整隱私權政策</string>
+    <string name="software_license">軟體授權</string>
     <string name="third_party_licenses">第三方授權</string>
 </resources>

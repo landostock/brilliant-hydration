@@ -54,6 +54,10 @@
             android:name=".ThirdPartyNoticesActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".ProjectLicenseActivity"
+            android:exported="false" />
+
         <service
             android:name=".PebbleHydrationService"
             android:exported="true"

@@ -13,6 +13,7 @@ history, CSV import, and Health Connect.
 - Install the watch app from the Pebble appstore.
 - [Install the optional Android companion](install-android.html).
 - [Read the privacy policy](privacy-policy.html).
+- [Read the software license](software-license.html).
 - [Read the third-party license notices](third-party-notices.html).
 - [View source code and releases](https://github.com/landostock/brilliant-hydration).
 

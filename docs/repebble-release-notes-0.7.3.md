@@ -11,3 +11,6 @@
 
 Install over the existing app. Do not uninstall first, or the local hydration history will be
 deleted.
+
+Source code and software license:
+https://landostock.github.io/brilliant-hydration/software-license.html

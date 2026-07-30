@@ -135,3 +135,12 @@ cd android
 ```
 
 The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+## License
+
+The original Brilliant Hydration source code is available under the
+[Mozilla Public License 2.0](LICENSE). Copyright (c) 2026 Lando Stock.
+
+The Brilliant Hydration name, logo, app icons, screenshots, and official visual identity are not
+licensed under the MPL 2.0. See [NOTICE.md](NOTICE.md) and [TRADEMARKS.md](TRADEMARKS.md) for the
+exact scope. Third-party components remain under their respective licenses.

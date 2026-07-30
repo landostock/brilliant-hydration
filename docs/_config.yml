@@ -4,4 +4,5 @@ theme: minima
 header_pages:
   - install-android.md
   - privacy-policy.md
+  - software-license.md
   - third-party-notices.md

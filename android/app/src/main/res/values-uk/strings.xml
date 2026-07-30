@@ -96,5 +96,6 @@
     <string name="later">Пізніше</string>
     <string name="update_install_note">Android може один раз попросити дозволити встановлення програм із браузера. Встановлюйте оновлення поверх наявної програми, щоб зберегти локальну копію.</string>
     <string name="full_privacy_policy">Повна політика конфіденційності</string>
+    <string name="software_license">Ліцензія ПЗ</string>
     <string name="third_party_licenses">Ліцензії сторонніх компонентів</string>
 </resources>

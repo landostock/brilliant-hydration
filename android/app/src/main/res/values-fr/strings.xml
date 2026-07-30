@@ -95,5 +95,6 @@
     <string name="later">Plus tard</string>
     <string name="update_install_note">Android peut vous demander une fois d’autoriser les installations depuis votre navigateur. Installez les mises à jour par-dessus l’application existante afin de conserver la sauvegarde locale.</string>
     <string name="full_privacy_policy">Politique de confidentialité complète</string>
+    <string name="software_license">Licence du logiciel</string>
     <string name="third_party_licenses">Licences tierces</string>
 </resources>

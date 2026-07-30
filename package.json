@@ -1,8 +1,9 @@
 {
   "name": "brilliant-hydration",
-  "author": "Lando",
+  "author": "Lando Stock",
   "version": "0.7.3",
   "private": true,
+  "license": "MPL-2.0",
   "keywords": [
     "pebble-app",
     "watchapp",

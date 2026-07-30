@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+
 var catalogs = {
   en: require("./en.json"),
   de: require("./de.json"),

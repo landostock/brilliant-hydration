@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+
 package com.brillianthydration.companion
 
 import io.rebble.pebblekit2.common.model.PebbleDictionary

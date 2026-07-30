@@ -15,6 +15,8 @@ This project uses two independent release channels:
 4. In the GitHub repository, enable Pages from the `main` branch and `/docs` folder.
 5. Confirm that `https://landostock.github.io/brilliant-hydration/privacy-policy.html` and
    `https://landostock.github.io/brilliant-hydration/install-android.html` are public.
+6. Confirm that `https://landostock.github.io/brilliant-hydration/software-license.html` is public
+   and that release descriptions link to it.
 
 ## Android release
 
@@ -57,6 +59,6 @@ A release is ready only after:
 - phone-to-watch backup and restore work on a physical Pebble
 - Health Connect denial, grant, sync, revocation, and unavailable states behave correctly
 - all Android resource locales contain the same strings
-- the public privacy and installation URLs work
+- the public privacy, installation, and software-license URLs work
 - Android cloud backup is limited to devices with encryption capability
 - GitHub dependency alerts and weekly Dependabot checks are enabled

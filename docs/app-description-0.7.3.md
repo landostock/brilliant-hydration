@@ -31,3 +31,6 @@ Install updates over the existing watch and Android apps. Do not uninstall first
 app deletes the local data stored by that app.
 
 Brilliant Hydration is a personal tracking tool and does not provide medical advice.
+
+Source code and software license:
+https://landostock.github.io/brilliant-hydration/software-license.html

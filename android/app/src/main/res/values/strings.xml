@@ -80,6 +80,7 @@
     <string name="privacy_control_title">Your control</string>
     <string name="privacy_control_body">There is no Brilliant Hydration account, advertising SDK, analytics service, or developer-operated server. You can pause Health Connect sync or revoke access at any time.</string>
     <string name="full_privacy_policy">Full privacy policy</string>
+    <string name="software_license">Software license</string>
     <string name="third_party_licenses">Third-party licenses</string>
     <string name="app_updates">App updates</string>
     <string name="companion_version">Companion %1$s</string>

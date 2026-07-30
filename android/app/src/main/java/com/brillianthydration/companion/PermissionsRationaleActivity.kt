@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+
 package com.brillianthydration.companion
 
 import android.content.Intent
@@ -44,6 +46,11 @@ class PermissionsRationaleActivity : ComponentActivity() {
                             Intent(this, ThirdPartyNoticesActivity::class.java),
                         )
                     },
+                    onOpenSoftwareLicense = {
+                        startActivity(
+                            Intent(this, ProjectLicenseActivity::class.java),
+                        )
+                    },
                 )
             }
         }
@@ -60,6 +67,7 @@ private fun PrivacyScreen(
     onClose: () -> Unit,
     onOpenFullPolicy: () -> Unit,
     onOpenThirdPartyLicenses: () -> Unit,
+    onOpenSoftwareLicense: () -> Unit,
 ) {
     Scaffold(containerColor = MaterialTheme.colorScheme.background) { padding ->
         Column(
@@ -97,6 +105,9 @@ private fun PrivacyScreen(
             )
             TextButton(onClick = onOpenFullPolicy) {
                 Text(stringResource(R.string.full_privacy_policy))
+            }
+            TextButton(onClick = onOpenSoftwareLicense) {
+                Text(stringResource(R.string.software_license))
             }
             TextButton(onClick = onOpenThirdPartyLicenses) {
                 Text(stringResource(R.string.third_party_licenses))

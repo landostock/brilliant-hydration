@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+
 function languageOptions(strings) {
   return [
     { label: strings.automatic, value: "0" },

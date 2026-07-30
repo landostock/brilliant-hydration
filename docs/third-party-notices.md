@@ -7,6 +7,8 @@ title: Brilliant Hydration third-party licenses
 
 Brilliant Hydration includes open-source software and fonts. The Android companion also includes the
 complete applicable license texts inside the app under **Privacy & data → Third-party licenses**.
+Brilliant Hydration's own source code is covered separately by the
+[Mozilla Public License 2.0](software-license.html).
 
 ## Apache License 2.0
 

@@ -95,5 +95,6 @@
     <string name="later">Mais tarde</string>
     <string name="update_install_note">O Android poderá pedir-te uma vez para permitires instalações a partir do navegador. Instala as atualizações sobre a app existente para manteres a cópia local.</string>
     <string name="full_privacy_policy">Política de privacidade completa</string>
+    <string name="software_license">Licença do software</string>
     <string name="third_party_licenses">Licenças de terceiros</string>
 </resources>

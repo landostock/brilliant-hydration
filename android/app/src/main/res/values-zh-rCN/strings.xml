@@ -93,5 +93,6 @@
     <string name="later">稍后</string>
     <string name="update_install_note">Android 可能会要求你允许浏览器安装应用，此操作只需一次。请直接覆盖安装更新，以保留本地备份。</string>
     <string name="full_privacy_policy">完整隐私政策</string>
+    <string name="software_license">软件许可</string>
     <string name="third_party_licenses">第三方许可</string>
 </resources>

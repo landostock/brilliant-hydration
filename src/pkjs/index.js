@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MPL-2.0
+
 var Clay = require("@rebble/clay");
 var buildConfig = require("./config");
 var customClay = require("./custom-clay");
