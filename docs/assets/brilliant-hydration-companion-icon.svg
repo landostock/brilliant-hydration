@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img"
+     aria-labelledby="title description">
+  <title id="title">Brilliant Hydration companion icon</title>
+  <desc id="description">A turquoise and blue water drop on a near-black background.</desc>
+  <rect width="108" height="108" fill="#08100F"/>
+  <path fill="#00D8C8"
+        d="M54 24C45 38 35 49 35 62c0 12 8 22 19 22s19-10 19-22C73 49 63 38 54 24z"/>
+  <path fill="#315BFF"
+        d="M39 64c6 3 12 5 19 3 5-1 9-4 14-7 1 11-7 19-18 19-8 0-14-6-15-15z"/>
+</svg>

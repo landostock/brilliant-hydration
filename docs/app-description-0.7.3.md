@@ -1,6 +1,7 @@
 # Brilliant Hydration
 
-Brilliant Hydration is a quick, focused water tracker built for Pebble.
+Brilliant Hydration makes water tracking on Pebble effortless: log a drink with one press, correct
+mistakes just as quickly, and get on with your day.
 
 ## Controls
 
@@ -9,27 +10,21 @@ Brilliant Hydration is a quick, focused water tracker built for Pebble.
 - **Select:** Open 7-day and 30-day statistics
 - **Hold Select:** Undo recent changes
 
-Set the drink and correction amounts separately in Settings. For example, Up can add 250 mL while
-Down corrects by 50 mL.
+Set the drink and correction amounts separately in the Pebble app settings. Prefer the original
+three-amount layout? **Classic controls** are still available.
 
-Updating from an earlier version? On first launch, choose the new controls or keep **Classic
-controls**, where Up, Select, and Down still log three different amounts.
+Browse individual days in the statistics, stay on track with smart reminders, and enjoy smooth
+water animations with a distinct color above your daily goal. Reminders, haptics, units, colors,
+and language are all adjustable.
 
-Quick entries merge into one clear result, and recent changes can be undone one by one. The 7-day
-and 30-day statistics let you inspect individual days and their original goals. Smart reminders can
-stay visible until you drink, follow up later, and use stronger haptics when needed.
-
-Controls, units, reminders, haptics, colors, and language are adjustable in the Pebble app settings.
-For quicker access, assign Brilliant Hydration to a Pebble shortcut.
+For the quickest access, assign Brilliant Hydration to a Pebble shortcut.
 
 ## Optional Android companion
 
-The free companion keeps a private 31-day recovery copy, restores data after a watch-app
-reinstallation, shows history on your phone, imports CSV files, and can sync water amounts with
-Health Connect.
+The free companion adds a private 31-day backup and restore, history on your phone, CSV import, and
+optional Health Connect sync.
 
-Tap **Companion App** on the Brilliant Hydration appstore page for the step-by-step installation
-guide, or open:
+Tap **Companion App** for the step-by-step installation guide, or open:
 https://landostock.github.io/brilliant-hydration/install-android.html
 
 Install updates over the existing watch and Android apps. Do not uninstall first: removing either
