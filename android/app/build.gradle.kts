@@ -80,11 +80,11 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
     implementation("androidx.health.connect:connect-client:1.1.0")
-    implementation("com.google.guava:guava:33.6.0-android")
-    implementation("io.rebble.pebblekit2:client:1.2.0")
+    implementation("com.google.guava:guava:33.7.1-android")
+    implementation("io.rebble.pebblekit2:client:1.3.0")
     implementation("org.apache.commons:commons-csv:1.14.1")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.json:json:20260719")
+    testImplementation("org.json:json:20260814")
 }
